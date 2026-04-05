@@ -1,0 +1,112 @@
+body{
+background-color: hsl(226, 25%, 17%);
+}
+
+.main{
+    display: flex;
+    align-items: center;
+    gap: 880px;
+}
+
+h1{
+    color: hsl(217, 61%, 90%);
+    font-family: sans-serif 
+}
+
+.second{
+    display: flex;
+    align-items: center;
+    gap: 665px;
+}
+
+.cape{
+    color: hsl(0, 0%, 93%);
+    background-color: hsl(227, 75%, 14%);
+    box-shadow: none;
+    border-radius: 35%;
+    width: 82px;
+    height: 33px;
+    border: none;
+
+}
+
+.dip{
+    display: flex;
+    gap: 10px;
+}
+
+.shvili{
+    display: flex;
+   flex-direction: column;
+    justify-content: space-between;
+    background-color: hsl(3, 77%, 44%);
+    width: 300px;
+    height: 180px;
+    border-radius: 8%;
+    padding: 10px;
+}
+
+h3{
+    color: white;
+}
+
+.picing{
+    width: 40px;
+    height: 40px;
+}
+
+.top{
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.press{
+    align-self: flex-start; 
+}
+
+.bridge{
+    display: flex;
+    gap: 28px;
+}
+
+.cross{
+
+     display: flex;
+   flex-direction: column;
+    justify-content: space-between;
+    background-color: hsl(3, 77%, 44%);
+    width: 300px;
+    height: 180px;
+    border-radius: 8%;
+    padding: 10px;
+}
+
+.dedadivi{
+   @media (max-width: 790px) {
+    
+    .dedadivi{
+        flex-direction: column;
+        width: 200px;
+        
+        
+    }
+
+    .shvili{
+
+        flex-direction: column;
+        width: 200px;
+        height: 270px;
+
+    }
+
+    .cross{
+        flex-direction: column;
+        width: 200px;
+        height: 270px;
+    }
+
+
+   }
+
+}
